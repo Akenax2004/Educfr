@@ -12,20 +12,20 @@
       </h1>
 
       <!-- Liens Desktop -->
-      <ul class="hidden md:flex space-x-10 text-gray-800 font-medium">
-        <li v-for="link in links" :key="link.name">
-          <RouterLink
-            :to="link.path"
-            class="relative group transition-all"
-          >
-            <span class="group-hover:text-indigo-600">{{ link.name }}</span>
+      <ul class="hidden md:flex space-x-10 text-gray-800 font-medium grid grid-cols-4 gap-4">
+          <li class="relative px-2 py-1 rounded transition hover:bg-indigo-100 hover:text-indigo-700 transition-transform duration-200 hover:scale-105" v-for="link in links" :key="link.name">
+            <RouterLink
+              :to="link.path"
+              class="relative group transition-all"
+            >
+              <span class="group-hover:text-indigo-600">{{ link.name }}</span>
 
-            <!-- Trait animé -->
-            <span
-              class="absolute left-0 -bottom-1 w-0 h-[2px] bg-indigo-600 rounded-full group-hover:w-full transition-all duration-300"
-            ></span>
-          </RouterLink>
-        </li>
+              <!-- Trait animé -->
+              <span
+                class="absolute left-0 -bottom-1 w-0 h-[2px] bg-indigo-600 rounded-full group-hover:w-full transition-all duration-300"
+              ></span>
+            </RouterLink>
+          </li>
       </ul>
 
       <!-- Profil utilisateur -->

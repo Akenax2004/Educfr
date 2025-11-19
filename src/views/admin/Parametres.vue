@@ -82,6 +82,6 @@
 </template>
 
 <script setup>
-import Sidebar from "@/components/Sidebar.vue"
-import Navbar from "@/components/Navbar.vue"
+import Sidebar from "@/components/admin/Sidebar.vue"
+import Navbar from "@/components/admin/Navbar.vue"
 </script>

@@ -65,7 +65,7 @@
 
       <!-- Modale -->
       <transition name="fade">
-        <div v-if="showModal" class="fixed inset-0 bg-black/40 flex items-center justify-center z-50">
+        <div v-if="showModal"  class="fixed inset-0 bg-white/20 backdrop-blur-md flex items-center justify-center z-50">
           <div class="bg-white rounded-xl shadow-lg p-6 max-w-lg w-full">
             <h2 class="text-xl font-bold mb-4">
               {{ modalType === 'view' ? 'Détails du cours' : modalType === 'edit' ? 'Modifier le cours' : 'Supprimer le cours' }}
@@ -111,8 +111,8 @@
 </template>
 
 <script setup>
-import Navbar from "@/components/Navbar.vue";
-import Sidebar from "@/components/Sidebar.vue";
+import Navbar from "@/components/admin/Navbar.vue";
+import Sidebar from "@/components/admin/Sidebar.vue";
 import { ref, computed } from "vue";
 
 const search = ref("");

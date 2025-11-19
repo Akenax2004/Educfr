@@ -10,49 +10,50 @@
       <!-- Navbar -->
       <Navbar />
       <main class="p-6">
-        <h1 class="text-3xl font-bold text-indigo-700 mb-6">➕ Ajouter un formateur</h1>
+        <h1 class="text-3xl font-bold text-indigo-700 mb-6">➕ Ajouter un cours</h1>
 
         <form @submit.prevent="submitForm" class="bg-white shadow-lg rounded-xl p-6 max-w-2xl">
 
-          <!-- Nom complet -->
+          <!-- Titre du cours -->
           <div class="mb-4">
-            <label class="block text-gray-700 font-medium mb-2">Nom complet</label>
+            <label class="block text-gray-700 font-medium mb-2">Titre du cours</label>
             <input
-              v-model="instructor.name"
+              v-model="course.title"
               type="text"
-              placeholder="Entrez le nom du formateur"
+              placeholder="Entrez le titre du cours"
               class="w-full p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-indigo-400 focus:outline-none"
               required
             />
           </div>
 
-          <!-- Email -->
+          <!-- Formateur -->
           <div class="mb-4">
-            <label class="block text-gray-700 font-medium mb-2">Email</label>
-            <input
-              v-model="instructor.email"
-              type="email"
-              placeholder="exemple@domaine.com"
+            <label class="block text-gray-700 font-medium mb-2">Formateur</label>
+            <select
+              v-model="course.instructor"
               class="w-full p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-indigo-400 focus:outline-none"
               required
-            />
+            >
+              <option disabled value="">Sélectionner un formateur</option>
+              <option v-for="f in instructors" :key="f.id" :value="f.name">{{ f.name }}</option>
+            </select>
           </div>
 
-          <!-- Spécialité -->
+          <!-- Description -->
           <div class="mb-4">
-            <label class="block text-gray-700 font-medium mb-2">Spécialité</label>
-            <input
-              v-model="instructor.specialty"
-              type="text"
-              placeholder="Ex: Développement Web, Mathématiques"
+            <label class="block text-gray-700 font-medium mb-2">Description</label>
+            <textarea
+              v-model="course.description"
+              placeholder="Description du cours"
               class="w-full p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-indigo-400 focus:outline-none"
-            />
+              rows="4"
+            ></textarea>
           </div>
 
-          <!-- Statut actif -->
+          <!-- Statut -->
           <div class="mb-4 flex items-center gap-3">
             <input
-              v-model="instructor.active"
+              v-model="course.active"
               type="checkbox"
               id="active"
               class="w-5 h-5 accent-indigo-600"
@@ -78,20 +79,27 @@
 
 <script setup>
 import { ref } from "vue";
-import Sidebar from "@/components/Sidebar.vue";
-import Navbar from "@/components/Navbar.vue";
+import Sidebar from "@/components/admin/Sidebar.vue";
+import Navbar from "@/components/admin/Navbar.vue";
 
-const instructor = ref({
-  name: "",
-  email: "",
-  specialty: "",
+const instructors = ref([
+  { id: 1, name: "Jean Dupont" },
+  { id: 2, name: "Sophie Akiba" },
+  { id: 3, name: "Martin Agossou" },
+  { id: 4, name: "Laura Tokpa" }
+]);
+
+const course = ref({
+  title: "",
+  instructor: "",
+  description: "",
   active: true
 });
 
 const submitForm = () => {
-  console.log("Nouveau formateur ajouté :", instructor.value);
-  alert(`Formateur ${instructor.value.name} ajouté avec succès !`);
-  // Ici tu peux ajouter la logique pour envoyer au backend (Axios / Laravel)
-  instructor.value = { name: "", email: "", specialty: "", active: true };
+  console.log("Nouveau cours ajouté :", course.value);
+  alert(`Cours ${course.value.title} ajouté avec succès !`);
+  // Ici tu peux intégrer la logique pour envoyer au backend (Axios / Laravel)
+  course.value = { title: "", instructor: "", description: "", active: true };
 };
 </script>

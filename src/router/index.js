@@ -1,18 +1,25 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import Dashboard from '../views/Dashboard.vue'
+import Dashboard from '../views/admin/Dashboard.vue'
 import Login from '../views/Login.vue'
 import Register from '../views/Register.vue'
-import Etudiants from '../views/Etudiants.vue'
-import Parametres from '../views/Parametres.vue'
-import Profil from '../views/Profil.vue'
-import Cours from '../views/Cours.vue'
-import Home from '../views/Home.vue'
-import Formateurs from '@/views/Formateurs.vue'
-import Devoirs from '@/views/Devoirs.vue'
-import AjoutEtudiant from '@/views/AjoutEtudiant.vue'
-import AjoutCours from '@/views/AjoutCours.vue'
-import AjoutFormateurs from '@/views/AjoutFormateurs.vue'
-import AjoutDevoirs from '@/views/AjoutDevoirs.vue'
+import Etudiants from '../views/admin/Etudiants.vue'
+import Parametres from '../views/admin/Parametres.vue'
+import Profil from '../views/admin/Profil.vue'
+import Cours from '../views/admin/Cours.vue'
+import Home from '../views/admin/Home.vue'
+import Formateurs from '@/views/admin/Formateurs.vue'
+import Devoirs from '@/views/admin/Devoirs.vue'
+import AjoutEtudiant from '@/views/admin/AjoutEtudiant.vue'
+import AjoutCours from '@/views/admin/AjoutCours.vue'
+import AjoutFormateurs from '@/views/admin/AjoutFormateurs.vue'
+import AjoutDevoirs from '@/views/admin/AjoutDevoirs.vue'
+import Dashboardetu from '@/views/etudiant/Dashboard.vue'
+import Coursetu from '@/views/etudiant/Cours.vue'
+import Devoirsetu from '@/views/etudiant/Devoirs.vue'
+import Notes from '@/views/etudiant/Notes.vue'
+import Profiletu from '@/views/etudiant/Profiletu.vue'
+
+
 
 const routes = [
   { path: '/', name: 'Login', component: Login },
@@ -29,6 +36,12 @@ const routes = [
   { path: '/cours/ajout', name: 'AjoutCours', component: AjoutCours },
   { path: '/formateurs/ajout', name: 'AjoutFormateurs', component: AjoutFormateurs },
   { path: '/devoirs/ajout', name: 'AjoutDevoirs', component: AjoutDevoirs },
+  { path: '/etudiant/dashboard', name: 'Dashboardetu', component: Dashboardetu },
+  { path: '/etudiant/cours', name: 'Coursetu', component: Coursetu },
+  { path: '/etudiant/devoirs', name: 'Devoirsetu', component: Devoirsetu },
+  { path: '/etudiant/notes', name: 'Notes', component: Notes },
+  { path: '/etudiant/profil', name: 'Profiletu', component: Profiletu },
+
 ]
 
 const router = createRouter({
