@@ -24,7 +24,7 @@
           <!-- CARD -->
           <div class="group relative bg-white/70 backdrop-blur-xl rounded-2xl p-6 border border-white/40 shadow-xl hover:shadow-2xl transition duration-300 hover:-translate-y-1">
             <div class="w-12 h-12 rounded-xl bg-indigo-100 flex items-center justify-center shadow-md group-hover:scale-110 transition">
-              <img src="../assets/users-group.svg" class="w-7">
+              <img src="../../assets/users-group.svg" class="w-7">
             </div>
             <h2 class="mt-4 text-gray-600 text-sm uppercase tracking-wider">Étudiants</h2>
             <p class="text-4xl font-extrabold text-gray-900 mt-1">{{ students.length }}</p>
@@ -33,7 +33,7 @@
           <!-- CARD -->
           <div class="group relative bg-white/70 backdrop-blur-xl rounded-2xl p-6 border border-white/40 shadow-xl hover:shadow-2xl transition duration-300 hover:-translate-y-1">
             <div class="w-12 h-12 rounded-xl bg-green-100 flex items-center justify-center shadow-md group-hover:scale-110 transition">
-              <img src="../assets/activity.svg" class="w-7">
+              <img src="../../assets/activity.svg" class="w-7">
             </div>
             <h2 class="mt-4 text-gray-600 text-sm uppercase tracking-wider">Cours</h2>
             <p class="text-4xl font-extrabold text-gray-900 mt-1">{{ courses.length }}</p>
@@ -42,7 +42,7 @@
           <!-- CARD -->
           <div class="group relative bg-white/70 backdrop-blur-xl rounded-2xl p-6 border border-white/40 shadow-xl hover:shadow-2xl transition duration-300 hover:-translate-y-1">
             <div class="w-12 h-12 rounded-xl bg-purple-100 flex items-center justify-center shadow-md group-hover:scale-110 transition">
-              <img src="../assets/bar.svg" class="w-7">
+              <img src="../../assets/bar.svg" class="w-7">
             </div>
             <h2 class="mt-4 text-gray-600 text-sm uppercase tracking-wider">Formateurs</h2>
             <p class="text-4xl font-extrabold text-gray-900 mt-1">{{ teachers.length }}</p>
@@ -51,7 +51,7 @@
           <!-- CARD -->
           <div class="group relative bg-white/70 backdrop-blur-xl rounded-2xl p-6 border border-white/40 shadow-xl hover:shadow-2xl transition duration-300 hover:-translate-y-1">
             <div class="w-12 h-12 rounded-xl bg-yellow-100 flex items-center justify-center shadow-md group-hover:scale-110 transition">
-              <img src="../assets/clock.svg" class="w-7">
+              <img src="../../assets/clock.svg" class="w-7">
             </div>
             <h2 class="mt-4 text-gray-600 text-sm uppercase tracking-wider">Notifications</h2>
             <p class="text-4xl font-extrabold text-gray-900 mt-1">12</p>

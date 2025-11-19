@@ -20,10 +20,10 @@
           class="p-2 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-md transition-all duration-200 shadow-md"
         >
           <span v-if="isCollapsed">
-            <img src="../assets/decrease.svg" alt="Déplier" class="w-6 opacity-90" />
+            <img src="../../assets/decrease.svg" alt="Déplier" class="w-6 opacity-90" />
           </span>
           <span v-else>
-            <img src="../assets/increase.svg" alt="Plier" class="w-6 opacity-90" />
+            <img src="../../assets/increase.svg" alt="Plier" class="w-6 opacity-90" />
           </span>
         </button>
       </div>

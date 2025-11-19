@@ -18,7 +18,7 @@
         <div class="md:col-span-1 bg-white shadow-xl rounded-2xl p-6 flex flex-col items-center">
           <!-- Avatar -->
           <img
-            src="../assets/user.svg"
+            src="../../assets/user.svg"
             alt="photo"
             class="w-32 h-32 rounded-full border-4 border-indigo-300 shadow-md mb-4"
           />

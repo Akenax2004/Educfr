@@ -31,7 +31,7 @@
       <!-- Profil utilisateur -->
       <div class="relative">
         <img
-          src="../assets/user.svg"
+          src="../../assets/user.svg"
           alt="profile"
           class="w-10 h-10 rounded-full cursor-pointer border-2 border-indigo-300 hover:scale-110 hover:shadow-lg transition-all duration-300"
           @click="toggleProfileMenu"
@@ -47,14 +47,14 @@
               to="/profil"
               class="flex px-4 py-2 text-gray-700 gap-3 items-center hover:bg-indigo-50 rounded-lg transition"
             >
-              <img class="w-5 opacity-80" src="../assets/profile.svg" /> Profil
+              <img class="w-5 opacity-80" src="../../assets/profile.svg" /> Profil
             </RouterLink>
 
             <RouterLink
               to="/parametres"
               class="flex px-4 py-2 text-gray-700 gap-3 items-center hover:bg-indigo-50 rounded-lg transition"
             >
-              <img class="w-5 opacity-80" src="../assets/setting.svg" /> Paramètres
+              <img class="w-5 opacity-80" src="../../assets/setting.svg" /> Paramètres
             </RouterLink>
 
             <div class="border-t my-2 border-gray-200/60"></div>
@@ -62,7 +62,7 @@
             <button
               class="flex w-full text-left px-4 py-2 text-red-600 gap-3 items-center hover:bg-red-50 rounded-lg transition"
             >
-              <img class="w-5 opacity-80" src="../assets/logout-svgrepo-com.svg" />
+              <img class="w-5 opacity-80" src="../../assets/logout-svgrepo-com.svg" />
               Déconnexion
             </button>
           </div>
@@ -74,7 +74,7 @@
         @click="toggleMobileMenu"
         class="md:hidden p-2 rounded-xl hover:bg-white/20 border border-white/30 transition backdrop-blur-md"
       >
-        <img class="w-6" src="../assets/list2.svg" alt="menu" />
+        <img class="w-6" src="../../assets/list2.svg" alt="menu" />
       </button>
     </nav>
 

@@ -6,7 +6,7 @@
 
     <!-- Contenu -->
     <div class="flex-1 flex flex-col bg-gradient-to-br from-gray-50 to-gray-100">
-      <Navbar />
+      <NavbarEtudiant />
 
       <div class="p-6">
         <h1 class="text-3xl font-bold text-indigo-700 mb-6">
@@ -55,7 +55,7 @@
 </template>
 
 <script setup>
-import Navbar from "@/components/admin/Navbar.vue";
+import NavbarEtudiant from "@/components/etudiant/NavbarEtudiant.vue";
 import StudentSidebar from "@/components/etudiant/SidebarEtudiant.vue";
 
 import { ref } from "vue";
