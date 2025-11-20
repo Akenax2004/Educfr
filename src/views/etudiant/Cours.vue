@@ -2,7 +2,7 @@
   <div class="flex min-h-screen text-black">
 
     <!-- Sidebar Étudiant -->
-    <SidebarEtudiant class="sticky top-0 self-start h-screen" />
+    <SidebarEtudiant customClass="sticky top-0 self-start h-[100vh]" />
     <!-- Contenu -->
     <div class="flex-1 flex flex-col bg-gradient-to-br from-gray-50 to-gray-100">
 

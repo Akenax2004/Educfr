@@ -18,6 +18,9 @@ import Coursetu from '@/views/etudiant/Cours.vue'
 import Devoirsetu from '@/views/etudiant/Devoirs.vue'
 import Notes from '@/views/etudiant/Notes.vue'
 import Profiletu from '@/views/etudiant/Profiletu.vue'
+import DashboardProf from '@/views/prof/Dashboard.vue'
+import CoursProf from '@/views/prof/Cours.vue'
+
 
 
 
@@ -41,6 +44,8 @@ const routes = [
   { path: '/etudiant/devoirs', name: 'Devoirsetu', component: Devoirsetu },
   { path: '/etudiant/notes', name: 'Notes', component: Notes },
   { path: '/etudiant/profil', name: 'Profiletu', component: Profiletu },
+  { path: '/prof/dashboard', name: 'DashboardProf', component: DashboardProf },
+  { path: '/prof/cours', name: 'CoursProf', component: CoursProf },
 
 ]
 

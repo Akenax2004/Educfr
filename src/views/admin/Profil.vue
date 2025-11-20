@@ -20,7 +20,7 @@
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
 
           <!-- Carte gauche (profil) -->
-          <div class="bg-white shadow-xl rounded-2xl p-6 flex flex-col items-center border">
+          <div class="bg-white shadow-xl rounded-2xl p-6 flex flex-col items-center ">
 
             <!-- Avatar -->
             <img
@@ -42,7 +42,7 @@
           </div>
 
           <!-- Carte droite (informations) -->
-          <div class="md:col-span-2 bg-white shadow-xl rounded-2xl p-6 border">
+          <div class="md:col-span-2 bg-white shadow-xl rounded-2xl p-6 ">
             <h2 class="text-lg font-semibold text-gray-700 mb-6">Informations du compte</h2>
 
             <!-- Liste des infos -->
